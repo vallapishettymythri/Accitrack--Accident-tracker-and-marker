@@ -22,7 +22,7 @@ if (isset($_POST['btnregister'])) {
             $error = "Already Registered with this Email or Phone";
         } else {
             // Insert new user
-            $insert = $conn->prepare("INSERT INTO tbl_registered (name, phone, email, password) VALUES (?, ?, ?, ?)");
+            $insert = $conn->prepare("INSERT INTO tbl_registered (fullname, phone, email, password) VALUES (?, ?, ?, ?)");
             if ($insert->execute([$name, $phone, $email, $password])) {
 
                 // ✅ Auto-login: fetch last inserted ID and start session
@@ -41,11 +41,11 @@ if (isset($_POST['btnregister'])) {
 }
 ?>
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register | Road Accident Tracker</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
     <style>
@@ -154,6 +154,55 @@ if (isset($_POST['btnregister'])) {
             text-align: center;
             margin-bottom: 10px;
             font-size: 14px;
+        }
+
+        /* ===== Mobile & Tablet Responsiveness ===== */
+        @media (max-width: 768px) {
+            .register-box {
+                width: 90%;
+                padding: 25px;
+            }
+
+            .register-btn {
+                font-size: 15px;
+                padding: 12px;
+            }
+
+            .form-group input {
+                padding: 10px;
+                font-size: 14px;
+            }
+
+            .home-btn {
+                top: 15px;
+                right: 20px;
+                width: 24px;
+                height: 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .register-box {
+                padding: 20px;
+            }
+
+            .register-box h2 {
+                font-size: 20px;
+            }
+
+            .form-group label {
+                font-size: 13px;
+            }
+
+            .form-group input {
+                font-size: 13px;
+                padding: 8px;
+            }
+
+            .register-btn {
+                font-size: 14px;
+                padding: 10px;
+            }
         }
     </style>
 

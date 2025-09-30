@@ -32,6 +32,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login | Road Accident Tracker</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
     <style>
@@ -141,6 +142,55 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             margin-bottom: 10px;
             font-size: 14px;
         }
+
+        /* ===== Mobile & Tablet Responsiveness ===== */
+        @media (max-width: 768px) {
+            .login-box {
+                width: 90%;
+                padding: 25px;
+            }
+
+            .login-btn {
+                font-size: 15px;
+                padding: 12px;
+            }
+
+            .form-group input {
+                padding: 10px;
+                font-size: 14px;
+            }
+
+            .home-btn {
+                top: 15px;
+                right: 20px;
+                width: 24px;
+                height: 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .login-box {
+                padding: 20px;
+            }
+
+            .login-box h2 {
+                font-size: 20px;
+            }
+
+            .form-group label {
+                font-size: 13px;
+            }
+
+            .form-group input {
+                font-size: 13px;
+                padding: 8px;
+            }
+
+            .login-btn {
+                font-size: 14px;
+                padding: 10px;
+            }
+        }
     </style>
 </head>
 <body>
@@ -169,7 +219,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <button class="login-btn" type="submit">Sign In</button>
 
     <div class="register-link">
-        <p><a href="#">Forgot Password?</a></p>
+<p><a href="forgot_password.php">Forgot Password?</a></p>
         <p>New user? <a href="register.php">Register here</a></p>
     </div>
 </form>

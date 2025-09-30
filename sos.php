@@ -8,6 +8,12 @@ if (!isset($_SESSION['user_id'])) {
     exit();
 }
 $user_id = $_SESSION['user_id'];
+
+// Fetch emergency contacts including favorite
+$stmt = $conn->prepare("SELECT name, phone, is_favorite FROM emergency_contacts WHERE user_id=:uid");
+$stmt->bindParam(':uid', $user_id, PDO::PARAM_INT);
+$stmt->execute();
+$contacts = $stmt->fetchAll(PDO::FETCH_ASSOC);
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -17,7 +23,6 @@ $user_id = $_SESSION['user_id'];
 <title>AcciTrack+ | SOS</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
 * { margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
@@ -117,10 +122,6 @@ $("#cancelBtn").click(function(){
     $("#countdown").text("SOS Cancelled").css("color","green");
     $(this).hide();
     sosTriggered = false;
-
-    // Optional: save cancel to DB
-    $.post("save_sos.php", {cancel:true});
-    setTimeout(()=>{ $("#countdown").fadeOut(); },2000);
 });
 
 function sendSOS(){
@@ -128,12 +129,35 @@ function sendSOS(){
         navigator.geolocation.getCurrentPosition(function(pos){
             let lat = pos.coords.latitude;
             let lng = pos.coords.longitude;
+            let locationLink = `https://www.google.com/maps?q=${lat},${lng}`;
+            let message = encodeURIComponent(`🚨 SOS! I need help! My location: ${locationLink}`);
 
-            // Send email with live location
-            $.post("send_sos_email.php", {lat:lat, lng:lng}, function(resp){
-                $("#countdown").text(resp).css("color","red");
-                $("#cancelBtn").hide();
-            });
+            let contacts = <?php echo json_encode($contacts); ?>;
+
+            // Detect mobile
+            let isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+
+            if(isMobile){
+                // Only send to favorite contact
+                let favContact = contacts.find(c => c.favorite == 1);
+                if(favContact){
+                    let phone = favContact.phone.replace(/\D/g,'');
+                    window.location.href = `https://wa.me/${phone}?text=${message}`;
+                    $("#countdown").text(`SOS message ready for ${favContact.name}`).css("color","red");
+                } else {
+                    $("#countdown").text("No favorite contact set!").css("color","orange");
+                }
+            } else {
+                // Desktop: open WhatsApp Web for all contacts
+                contacts.forEach(contact => {
+                    let phone = contact.phone.replace(/\D/g,'');
+                    window.open(`https://wa.me/${phone}?text=${message}`, '_blank');
+                });
+                $("#countdown").text("SOS links opened! Send messages to contacts.").css("color","red");
+            }
+
+            $("#cancelBtn").hide();
+
         }, function(){
             $("#countdown").text("Failed to get location").css("color","orange");
         });

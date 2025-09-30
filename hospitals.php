@@ -44,7 +44,7 @@ session_start();
               while (($data = fgetcsv($file)) !== FALSE) {
                   $row = array_combine($header, $data);
 
-                  $name     = $row['Hospital Name'] ?? '';
+                  $name     = $row['Hospitals'] ?? '';
                   $type     = $row['Type'] ?? '';
                   $special  = $row['Specialty'] ?? '';
                   $location = $row['Location'] ?? '';

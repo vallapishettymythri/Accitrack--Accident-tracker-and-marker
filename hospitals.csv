@@ -1,31 +1,46 @@
-Hospital Name,Type,Specialty,Location,Beds,Contact Info
-Apollo Hospitals,Private,Multispecialty,Jubilee Hills,550,+91-40-23607777
-Yashoda Hospitals,Private,Multispecialty,Somajiguda,1000,+91-40-45674567
-KIMS Hospitals,Private,Multispecialty,Kondapur,300,+91-40-44885000
-Care Hospitals,Private,"Cardiology, General Medicine",Banjara Hills,250,+91-40-30418888
-NIMS (Nizam’s Institute of Medical Sciences),Government,"Teaching, Multispecialty",Punjagutta,985,+91-40-23489000
-Gandhi Hospital,Government,"General, Emergency",Secunderabad,1200,+91-40-27505566
-Osmania General Hospital,Government,"General, Surgery",Afzal Gunj,1170,+91-40-24600144
-Basavatarakam Indo American Cancer Hosp.,Trust,Oncology,Banjara Hills,500,+91-40-23551235
-Rainbow Children’s Hospital,Private,"Pediatrics, Maternity",Banjara Hills,200,+91-40-22334455
-Medicover Hospitals,Private,Multispecialty,HITEC City,250,+91-40-67889900
-SLG Hospitals,Private,Multispecialty,Nizampet,200,+91-40-44101111
-Citizens Specialty Hospital,Private,"General, Emergency",Nalagandla,300,+91-40-67676767
-Niloufer Hospital,Government,Child & Women’s Health,Red Hills,400,+91-40-23397033
-Continental Hospitals,Private,"Multispecialty, Surgery",Gachibowli,750,+91-40-67000000
-Sunshine Hospitals,Private,"Orthopedics, General",Secunderabad,300,+91-40-44550000
-AIG Hospitals,Private,"Gastroenterology, Multispecialty",Gachibowli,800,+91-40-42444244
-Prathima Hospitals,Private,"General, Cardiology",Kachiguda,300,+91-40-24606444
-Global Hospitals,Private,"Liver, Heart, Multispecialty",Lakdikapul,450,+91-40-23244444
-LV Prasad Eye Institute,Trust,Ophthalmology,Banjara Hills,200,+91-40-30612626
-Archana Hospitals,Private,"General, Orthopedics",Madina Guda,150,+91-40-23046333
-Russh Super Speciality Hospital,Private,Multispecialty,Suchitra,220,+91-40-29882222
-Nikhil Hospitals,Private,Multispecialty,Siddipet,100,+91-8457-220011
-Ankura Hospital for Women & Children,Private,"Pediatrics, Maternity",KPHB,120,+91-40-48505050
-Pace Hospitals,Private,"Gastroenterology, Multispecialty",Hitech City,150,+91-40-48486868
-Apollo Cradle,Private,"Maternity, Pediatrics",Kondapur,90,+91-40-30003333
-BBR Super Speciality Hospital,Private,"Orthopedics, General",Balanagar,180,+91-40-23772277
-TX Hospitals,Private,"General, Cardiology",Uppal,140,+91-40-27279999
-Mahavir Hospital & Research Centre,Trust,"General, Surgery",Hyderguda,250,+91-40-23228989
-Malla Reddy Narayana Multispeciality Hospital,Private,Multispecialty,Kompally,750,+91-40-67000099
-Sri Shankara Nethralaya,Trust,Ophthalmology,ECIL,80,+91-40-27125566
+Hospitals,Type,Specialty,Location,Beds,Contact Info,,Latitude,Longititude
+Apollo Hospitals,Private,Multispecialty,Jubilee Hills,550,+91-40-23607777,,17.4238967,78.3996629
+Yashoda Hospitals,Private,Multispecialty,Somajiguda,1000,+91-40-45674567,,17.4238922,78.3687628
+KIMS Hospitals,Private,Multispecialty,Kondapur,300,+91-40-44885000,,17.4659598,78.3652529
+Care Hospitals,Private,"Cardiology, General Medicine",Banjara Hills,250,+91-40-30418888,,,
+NIMS (Nizamï¿½s Institute of Medical Sciences),Government,"Teaching, Multispecialty",Punjagutta,985,+91-40-23489000,,17.421937,78.4494318
+Sri Sai Sanjeevani Hospitals,Private,Multispecialty,Kachiguda,200,+91-40-24603333,,17.4219327,78.4108068
+Prathima Hospitals,Private,"Multispecialty, Trauma Care",Kachiguda,400,+91-40-66550000,,17.3900251,78.492637
+Lotus Hospitals for Women & Children,Private,"Gynecology, Pediatrics",Lakdikapul,150,+91-40-40306666,,17.4041649,78.4583931
+OMNI Hospitals,Private,Multispecialty,Nampally,250,+91-40-30444444,,17.4041606,78.4197681
+Pace Hospitals,Private,"Gastroenterology, Urology, Orthopedics",Hitech City,300,+91-40-48486868,,17.4469083,78.3816612
+Ankura Hospital for Women & Children,Private,Women & Child Care,Banjara Hills,180,+91-40-67006700,,17.4116892,78.4298878
+Kamineni Hospitals,Private,"Multispecialty, Teaching",LB Nagar,600,+91-40-39879999,,17.35145,78.557286
+TX Hospitals,Private,Multispecialty,Kachiguda,220,+91-40-24688888,,17.389563,78.4928787
+ESI Hospital,Government,"General, Multispecialty",Sanathnagar,500,+91-40-23812222,,17.4483799,78.4368799
+Govt. General & Chest Hospital,Government,"Respiratory, Pulmonology",Erragadda,400,+91-40-23814422,,17.4462137,78.433545
+Continental Hospitals,Private,"Multispecialty, Cardiology, Oncology",Gachibowli,750,+91-40-66000666,,17.4175264,78.336883
+AIG Hospitals,Private,"Gastroenterology, Multispecialty",Gachibowli,800,+91-40-42446444,,17.4433696,78.3637686
+Sunshine Hospitals,Private,"Orthopedics, Multispecialty",Secunderabad,350,+91-40-44550000,,17.4439829,78.4694872
+Basavatarakam Indo American Cancer Hosp,Trust,"Oncology, Cancer Research",Banjara Hills,500,+91-40-23551235,,17.4171079,78.4279484
+Rainbow Children's Hospital,Private,"Pediatrics, Neonatology",Banjara Hills,300,+91-40-44118181,,17.4171076,78.4202235
+Virinchi Hospitals,Private,"Multispecialty, Cardiology",Banjara Hills,600,+91-40-46999999,,17.4080202,78.4486827
+Asian Institute of Gastroenterology,Private,Gastroenterology,Somajiguda,700,+91-40-23378888,,17.421208,78.4537528
+LV Prasad Eye Institute,Trust,"Ophthalmology, Eye Care",Banjara Hills,200,+91-40-30612626,,17.4639017,78.4276579
+Mediciti Hospitals,Private,"General, Multispecialty",Medchal,300,+91-40-30101818,,17.4638296,78.3040446
+Gandhi Hospital,Government,"Teaching, Multispecialty",Secunderabad,1200,+91-40-27505566,,17.4233214,78.501491
+Shadan Institute of Medical Sciences,Private,"Teaching, Multispecialty",Peerancheruvu,700,+91-40-23583333,,17.3523227,78.3702355
+Apollo Cradle,Private,"Maternity, Pediatrics",Jubilee Hills,150,+91-40-23607777,,17.4166875,78.4149876
+MaxCure Hospitals,Private,Multispecialty,Madhapur,500,+91-40-49404040,,17.4486416,78.3808563
+KIMS Secunderabad,Private,Multispecialty,Secunderabad,1000,+91-40-44885000,,17.4486246,78.3036042
+Sunshine Musculoskeletal Institute,Private,"Orthopedics, Spine Care",Secunderabad,300,+91-40-44550000,,17.4420385,78.4726157
+Udbhav Hospital,Private,"Pediatrics, Women Care",Secunderabad,100,+91-40-27808899,,17.4420374,78.4571659
+Deccan Hospital,Private,Multispecialty,Somajiguda,200,+91-40-23403200,,17.4247384,78.4529074
+Global Hospital,Private,"Multispecialty, Liver Transplant",Lakdikapul,450,+91-40-23244444,,17.4052605,78.460613
+CARE Institute of Medical Sciences,Private,"Cardiology, Oncology",Banjara Hills,300,+91-40-30418888,,17.4114138,78.4377232
+Malla Reddy Narayana Multispeciality Hospital,Private,Multispecialty,Jeedimetla,1000,+91-40-23785858,,17.543957,78.4308861
+Prime Hospitals,Private,Multispecialty,Kukatpally,250,+91-40-23467890,,17.486487,78.3968204
+Yashoda Super Specialty Hospital,Private,"Cardiology, Neurology",Malakpet,400,+91-40-24555555,,17.3744095,78.4973319
+St. Theresaï¿½s Hospital,Trust,"General, Multispecialty",Sanathnagar,350,+91-40-23814444,,17.4520682,78.4359249
+Niloufer Hospital,Government,"Pediatrics, Women Care",Red Hills,500,+91-40-23314282,,17.3986728,78.4584806
+Osmania General Hospital,Government,"Teaching, Multispecialty",Afzal Gunj,1200,+91-40-24600146,,17.3742889,78.4720102
+MNJ Cancer Hospital,Government,"Oncology, Cancer Research",Red Hills,650,+91-40-23318422,,17.3985266,78.4599017
+Aware Gleneagles Global Hospital,Private,"Multispecialty, Liver & Kidney Transplant",LB Nagar,450,+91-40-23244444,,17.3459452,78.5373693
+Medicover Hospitals,Private,Multispecialty,Hitech City,600,+91-40-68334444,,17.4508696,78.3736402
+Omega Hospitals,Private,"Oncology, Cancer Care",Banjara Hills,350,+91-40-49107777,,17.4135613,78.4214463
+Ramesh Hospitals,Private,"Cardiology, Multispecialty",Secunderabad,300,+91-40-27710000,,17.413557,78.3828213

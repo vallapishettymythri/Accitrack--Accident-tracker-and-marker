@@ -12,53 +12,68 @@ $user_id = $_SESSION['user_id'];
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AcciTrack+ | Emergency Contacts</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AcciTrack+ | Emergency Contacts</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
-        * { margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+* { margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
 
-        body {
-            background-image: linear-gradient(to right, #243949 0%, #517fa4 100%);
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-            background-size: cover;
-        }
+body {
+    background-image: linear-gradient(to right, #243949 0%, #517fa4 100%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
 
-        .main {
-            display: flex;
-            justify-content: center;
-            padding: 30px 0;
-            min-height: 100vh;
-            align-items: flex-start;
-        }
+.main {
+    display: flex;
+    justify-content: center;
+    padding: 20px 10px;
+    min-height: 100vh;
+    align-items: flex-start;
+}
 
-        .container-box {
-            display: flex;
-            flex-direction: column;
-            padding: 20px;
-            width: 1100px;
-            min-height: 540px;
-            border-radius: 10px;
-            background-color: #fff;
-            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
-            position: relative;
-        }
+.container-box {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 100%;
+    max-width: 1100px;
+    min-height: 540px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    position: relative;
+    overflow-x: auto;
+}
 
-        .container-box h1 { font-size: 22px; margin-bottom: 15px; }
+.container-box h1 { font-size: 22px; margin-bottom: 15px; }
 
-        .table-hover tbody tr:hover { background-color: #f0f4ff; }
-        .favorite { color: gold; cursor: pointer; font-size: 18px; }
-        .not-favorite { color: #ccc; cursor: pointer; font-size: 18px; }
+.table-hover tbody tr:hover { background-color: #f0f4ff; }
+.favorite { color: gold; cursor: pointer; font-size: 18px; }
+.not-favorite { color: #ccc; cursor: pointer; font-size: 18px; }
 
-        @media(max-width: 768px){
-            .container-box { width: 95%; }
-        }
-    </style>
+@media(max-width: 992px){
+    .container-box { padding: 15px; min-height: auto; }
+    table { font-size: 14px; }
+}
+
+@media(max-width: 768px){
+    .container-box { width: 95%; padding: 10px; }
+    table { font-size: 13px; }
+    th, td { padding: 6px; vertical-align: middle; }
+    #addContactBtn { width: 100%; margin-bottom: 10px; }
+}
+
+@media(max-width: 576px){
+    table { font-size: 12px; }
+    th, td { padding: 4px; }
+}
+</style>
 </head>
 <body>
 
@@ -67,10 +82,11 @@ $user_id = $_SESSION['user_id'];
 
         <h1>Emergency Contacts</h1>
         <hr>
-        <div class="d-flex justify-content-end mb-2">
+        <div class="d-flex justify-content-end mb-2 flex-wrap">
             <button class="btn btn-dark" id="addContactBtn"><i class="fa fa-plus"></i> Add Contact</button>
         </div>
 
+        <div class="table-responsive">
         <table class="table table-bordered table-hover text-center align-middle">
             <thead class="table-light">
                 <tr>
@@ -87,6 +103,7 @@ $user_id = $_SESSION['user_id'];
                 <tr><td colspan='7'>Loading...</td></tr>
             </tbody>
         </table>
+        </div>
     </div>
 </div>
 
@@ -124,7 +141,7 @@ $user_id = $_SESSION['user_id'];
   </div>
 </div>
 
-<!-- Toast for Success Messages -->
+<!-- Toast -->
 <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999">
   <div id="successToast" class="toast align-items-center text-white bg-success border-0" role="alert">
     <div class="d-flex">

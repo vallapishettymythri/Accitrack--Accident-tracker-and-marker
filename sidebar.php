@@ -122,6 +122,7 @@
 <!-- Hamburger -->
 <div class="hamburger" onclick="toggleSidebar()">☰</div>
 
+
 <!-- Sidebar -->
 <div class="sidebar">
     <a href="dashboard.php"><i>📊</i> <span>Dashboard</span></a>
